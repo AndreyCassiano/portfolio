@@ -16,6 +16,10 @@
 
 /*Estilo links*/
 .btn{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
     background-color: var(--clr-primary);
     width: fit-content;
     padding: 0.75rem 1rem;
@@ -202,6 +206,10 @@ header nav a{
 }
 
 .base-list > li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     padding: 1rem;
     
     background-color: var(--clr-primary);
@@ -215,6 +223,13 @@ header nav a{
 .conhecimentos-list{
     gap: 20px;
     flex-wrap: wrap;
+}
+.conhecimentos-list > li{
+    width: 72px;
+    height: 72px;
+}
+.conhecimentos-list > li > img{
+    width: 75px;
 }
 
 /*Contatos*/
@@ -240,8 +255,18 @@ header nav a{
 }
 
 #contato > ul > li{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
     font-size: 18px;
     font-weight: 500;
+}
+.icon-wrapper{
+    display: flex;
+    justify-content: center;
+
+    width: 2rem;
 }
 
 #contato a{

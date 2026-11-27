@@ -37,6 +37,19 @@
     width: 100%;
 }
 
+section{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+}
+section h2{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 150%;
+
+    text-transform: uppercase; /*Minha fonte ja é em caixa alta, mas vai que...*/
+}
+
 /*Header*/
 header {
     display: flex;
@@ -72,13 +85,12 @@ header nav a{
 
 /*Home*/
 #home{
-    display: flex;
-    flex-direction: column;
     justify-content: center;
 
     height: 700px;
 
     padding-inline: 1.5rem;
+    padding: 0%;
 }
 .home-cta{
     display: flex;
@@ -92,6 +104,8 @@ header nav a{
     background-repeat: no-repeat;
     background-position: rem;
     background-size: 300px;
+
+    margin-left: 2rem;
 }
 
 .home-heading{
@@ -116,22 +130,10 @@ header nav a{
 
 /*Sobre*/
 #sobre{
-    display: flex;
-    flex-direction: column;
     gap: 1rem;
-
-    padding: 2rem 1.5rem;
 
     background-color: var(--clr-black);
     color: var(--clr-white);
-}
-
-#sobre > h2{
-    font-size: 24px;
-    font-weight: 500;
-    line-height: 150%;
-
-    text-transform: uppercase; /*Minha fonte ja é em caixa alta, mas vai que...*/
 }
 
 #sobre > img{
@@ -144,4 +146,34 @@ header nav a{
     gap: 1.5rem;
 
     width: 100%;
+}
+
+/*Projetos*/
+#projetos{
+    gap: 1.5rem;
+}
+
+.cards-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card{
+    background-color: var(--clr-black);
+    color: var(--clr-white);
+
+    padding: 1.25rem;
+
+    border-radius: 4px;
+}
+
+.card > img{
+    width: 100%;
+    border-radius: 6px;
+}
+
+.card > h3{
+    font-weight: 18px;
+    font-weight: 500;
 }

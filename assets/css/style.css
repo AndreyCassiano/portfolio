@@ -177,3 +177,42 @@ header nav a{
     font-weight: 18px;
     font-weight: 500;
 }
+
+/*Seriços e Conhecimentos*/
+#servicos{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    background-color:var(--clr-black);
+    color: var(--clr-white);
+}
+
+.servicos-list{
+    gap: 1rem;
+}
+
+.base-list{
+    display: flex;
+    
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.base-list > li{
+    padding: 1rem;
+    
+    background-color: var(--clr-primary);
+
+    border-radius: 3px;
+
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.conhecimentos-list{
+    gap: 20px;
+    flex-wrap: wrap;
+}
